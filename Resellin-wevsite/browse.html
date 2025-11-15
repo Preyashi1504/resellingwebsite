@@ -1,0 +1,196 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>ReSell | Browse</title>
+
+    <style>
+        /* Google Font */
+        @import url('https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600&display=swap');
+
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+            font-family: 'Poppins', sans-serif;
+        }
+
+        body {
+            background: #f4f6f9;
+            color: #333;
+        }
+
+        /* NAVBAR */
+        nav {
+            background: #111427;
+            padding: 15px 0;
+            position: sticky;
+            top: 0;
+            z-index: 100;
+        }
+
+        nav .container-nav {
+            width: 90%;
+            max-width: 1200px;
+            margin: auto;
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+        }
+
+        nav h2 {
+            color: #fff;
+            font-weight: 600;
+        }
+
+        nav ul {
+            display: flex;
+            list-style: none;
+            gap: 35px;
+        }
+
+        nav ul li a {
+            color: #fff;
+            text-decoration: none;
+            font-weight: 500;
+            transition: 0.3s ease;
+        }
+
+        nav ul li a:hover {
+            color: #ffb74d;
+        }
+
+        /* HEADER */
+        .header {
+            text-align: center;
+            padding: 70px 20px;
+            background: linear-gradient(to right, #ff9800, #ffb74d);
+            color: white;
+        }
+
+        .header h1 {
+            font-size: 45px;
+            font-weight: 600;
+        }
+
+        /* MAIN SECTION */
+        .section {
+            width: 90%;
+            max-width: 1250px;
+            margin: 40px auto;
+            background: #fff;
+            padding: 35px;
+            border-radius: 15px;
+            box-shadow: 0 0 25px rgba(0,0,0,0.08);
+        }
+
+        /* PRODUCT GRID */
+        .grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(260px, 1fr));
+            gap: 25px;
+        }
+
+        /* CARD */
+        .card {
+            background: #fff;
+            padding: 20px;
+            border-radius: 14px;
+            box-shadow: 0 4px 18px rgba(0,0,0,0.08);
+            transition: 0.3s ease;
+        }
+
+        .card:hover {
+            transform: translateY(-6px);
+        }
+
+        .card img {
+            width: 100%;
+            height: 180px;
+            object-fit: cover;
+            border-radius: 10px;
+            margin-bottom: 10px;
+        }
+
+        .card h3 {
+            font-size: 17px;
+            font-weight: 600;
+        }
+
+        .card p {
+            font-size: 14px;
+            color: #555;
+            margin-top: 5px;
+        }
+    </style>
+
+</head>
+<body>
+
+<nav>
+    <div class="container-nav">
+        <h2>ReSell</h2>
+        <ul>
+            <li><a href="#">Home</a></li>
+            <li><a href="#">About</a></li>
+            <li><a href="#">Browse</a></li>
+            <li><a href="#">Sell</a></li>
+            <li><a href="#">Contact</a></li>
+        </ul>
+    </div>
+</nav>
+
+<div class="header">
+    <h1>Browse Items</h1>
+</div>
+
+<div class="section">
+    <div class="grid">
+
+        <!-- 20 PRODUCT CARDS -->
+        <div class="card"><img src="Mobile phone.jpeg"><h3>Mobile Phone</h3><p>₹4,500 • Good Condition</p></div>
+
+        <div class="card"><img src="Headphones.jpeg"><h3>Headphones</h3><p>₹800 • Like New</p></div>
+
+        <div class="card"><img src="Study table.jpeg"><h3>Study Table</h3><p>₹1,200 • Used</p></div>
+
+        <div class="card"><img src="bag.jpeg"><h3>Bag</h3><p>₹500 • Good</p></div>
+
+        <div class="card"><img src="Office Chair.jpeg"><h3>Office Chair</h3><p>₹2,000 • Used</p></div>
+
+        <div class="card"><img src="sneaker.jpeg"><h3>Sneakers</h3><p>₹1,500 • Used</p></div>
+
+        <div class="card"><img src="speaker.jpeg"><h3>Speaker</h3><p>₹900 • Like New</p></div>
+
+        <div class="card"><img src="Keyboard.jpeg"><h3>Keyboard</h3><p>₹600 • Good</p></div>
+
+        <div class="card"><img src="Wrist Watch.jpeg"><h3>Wrist Watch</h3><p>₹1,800 • Good</p></div>
+
+        <div class="card"><img src="Microwave.jpeg"><h3>Microwave</h3><p>₹3,200 • Used</p></div>
+
+        <div class="card"><img src="DSLR Camera.jpeg"><h3>DSLR Camera</h3><p>₹12,000 • Good</p></div>
+
+        <div class="card"><img src="Book Set.webp"><h3>Books Set</h3><p>₹400 • Used</p></div>
+
+        <div class="card"><img src="Television.jpg"><h3>Television</h3><p>₹7,000 • Good</p></div>
+
+        <div class="card"><img src="Sofa.jpeg"><h3>Sofa</h3><p>₹5,500 • Used</p></div>
+
+        <div class="card"><img src="Water purifier.jpeg"><h3>Water Purifier</h3><p>₹2,200 • Good</p></div>
+
+        <div class="card"><img src="Fan.jpeg"><h3>Fan</h3><p>₹700 • Used</p></div>
+
+        <div class="card"><img src="Mixer Grinder.jpeg"><h3>Mixer Grinder</h3><p>₹1,100 • Like New</p></div>
+
+        <div class="card"><img src="Iron.jpeg"><h3>Iron</h3><p>₹400 • Good</p></div>
+
+        <div class="card"><img src="Airpods.jpeg"><h3>Airpods</h3><p>₹3,500 • Like New</p></div>
+
+        <div class="card"><img src="Power Bank.jpeg"><h3>Power Bank</h3><p>₹600 • Good</p></div>
+
+    </div>
+</div>
+
+</body>
+</html>
